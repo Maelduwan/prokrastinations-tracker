@@ -1,0 +1,25 @@
+# Abhängigkeiten und gebaute Dateien (lassen sich mit npm install / npm run build neu erzeugen)
+node_modules
+dist
+tsconfig.tsbuildinfo
+*.tsbuildinfo
+
+# Geheime Werte: Datenbank-Adresse und -Schlüssel, nie ins Repo
+.env
+.env.*
+!.env.example
+
+# Persönliche Einstellungen von Werkzeugen
+.claude/
+.vscode/
+.idea/
+
+# System
+.DS_Store
+
+# Echte Exporte mit Daten der Gruppe gehören nicht ins Repo (liegen in 05_Selbstexperiment/Auswertung)
+Bericht_Selbstexperiment_*.pdf
+Tageseintraege_*.csv
+Ausloeser_*.csv
+Strategie-Ereignisse_*.csv
+Wochenreflexionen_*.csv
